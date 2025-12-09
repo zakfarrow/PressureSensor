@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ski Pressure Sensor"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ready to connect..."
+            android:textSize="16sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp"
+            android:textAlignment="center" />
+
+        <Button
+            android:id="@+id/scanButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan for Device"
+            android:textSize="18sp"
+            android:layout_gravity="center_horizontal"
+            android:paddingHorizontal="32dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/recordButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start Recording"
+            android:textSize="18sp"
+            android:layout_gravity="center_horizontal"
+            android:paddingHorizontal="32dp"
+            android:backgroundTint="@android:color/holo_green_light"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/viewRunsButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Recorded Runs"
+            android:textSize="16sp"
+            android:layout_gravity="center_horizontal"
+            android:paddingHorizontal="32dp"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:id="@+id/pressureText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--"
+            android:textSize="48sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_horizontal"
+            android:textColor="@android:color/holo_blue_dark" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Shin Pressure"
+            android:textSize="14sp"
+            android:layout_gravity="center_horizontal"
+            android:alpha="0.6"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:id="@+id/devicesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ready to record"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:background="#F5F5F5"
+            android:padding="16dp" />
+
+    </LinearLayout>
+</ScrollView>
